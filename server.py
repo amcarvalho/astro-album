@@ -28,7 +28,7 @@ album.render_all()  # re-apply the current templates, so image updates fix exist
 
 UPLOAD_PASSWORD = os.environ.get("UPLOAD_PASSWORD") or "upload_new_photo_now"
 
-app = FastAPI(title="Astro Album")
+app = FastAPI(title="Astro Album", docs_url=None, redoc_url=None, openapi_url=None)
 jobs: dict[str, dict] = {}
 work: "queue.Queue[str]" = queue.Queue()
 
